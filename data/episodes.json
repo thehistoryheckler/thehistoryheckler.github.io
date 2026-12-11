@@ -1,0 +1,114 @@
+{
+  "_comment": "The episode registry for the site. status 'published' needs youtube_id and published_at; anything else is listed as upcoming with no date.",
+  "episodes": [
+    {
+      "slug": "a-day-in-ancient-rome",
+      "title": "A Day in Ancient Rome, Hour by Hour",
+      "status": "upcoming",
+      "status_label": "In production",
+      "youtube_id": null,
+      "published_at": null,
+      "era": "Ancient Rome",
+      "subjects": [
+        "Roman daily life",
+        "Timekeeping",
+        "Housing",
+        "Baths and latrines",
+        "Food",
+        "Law and the courts"
+      ],
+      "thumbnail": null,
+      "teaser": "One ordinary Roman day, from a street already busy at three in the morning to the walk home in the dark, measured against the poet Martial's own timetable.",
+      "intro": "The Rome in your head is marble. Marcus rents a room five floors up. Our first episode follows one ordinary day in the imperial city, hour by Roman hour, with a gentleman from 1890s London who has strong views on all of it. Our day opens at three in the morning, on a street full of wagons, because the law restricted heavy wagons on Rome's streets until the tenth hour of the day. Breakfast is optional. Laundry involves urine. Lunch involves fish sauce. The baths are noisy. At the public latrine, the seats share a bench. So do you. And nobody lights the streets on the way home.",
+      "chapters": [
+        {
+          "title": "Rush hour at 3 a.m."
+        },
+        {
+          "title": "The mule, Marcus and the fifth floor"
+        },
+        {
+          "title": "Dawn, and Martial's timetable"
+        },
+        {
+          "title": "The morning call (and a borrowed toga)"
+        },
+        {
+          "title": "The Forum: paid to clap"
+        },
+        {
+          "title": "The fullery's secret ingredient"
+        },
+        {
+          "title": "Lunch, with fish sauce"
+        },
+        {
+          "title": "The walls of Pompeii"
+        },
+        {
+          "title": "The baths, Seneca's neighbours, the latrine"
+        },
+        {
+          "title": "Dinner at Gaius's"
+        },
+        {
+          "title": "Night"
+        }
+      ],
+      "context": "<p>The episode is set in the city of Rome in the late first century AD, under the Flavian emperors, with side trips to Pompeii, whose walls and shops survived under the ash of AD 79. Its spine is a short poem by Martial (<i>Epigrams</i> 4.8) that runs through a Roman day hour by hour: morning calls on patrons, lawyers in court, work, rest, exercise and dinner. Martial gives the eighth hour to exercise; our Romans go on to the baths. Martial was a satirist, so we treat his timetable as a joke with a true shape rather than a schedule anyone kept to the minute.</p><p>Roman hours were not ours. Daylight was always divided into twelve, so an hour stretched in summer and shrank in winter. We set the day in late March, near the equinox, when a Roman hour and a modern one roughly agree.</p>",
+      "discoveries": [
+        "Heavy wagons were kept off Rome's streets from sunrise until the tenth hour of the day, with exceptions such as temple building. The restriction probably shifted some deliveries later, after the tenth hour and into the night. In Juvenal's satire, Umbricius says the racket would wake a seal.",
+        "Advocates in the Centumviral court hired applause. Pliny the Younger reports that two of his own attendants were recruited for three denarii each, and that the loudest applause marks the worst speaker.",
+        "Fullers could clean wool with stale urine, and Suetonius says the emperor Vespasian found a way to tax urine.",
+        "At the baths, oil and a curved metal strigil were a familiar way to clean the skin.",
+        "By one scholar's count, Pompeii had 158 bars. Some rented rooms lacked a dedicated kitchen; a portable brazier was another option.",
+        "Public latrines were usually long shared benches with no partitions between the seats."
+      ],
+      "plates": [
+        {
+          "image": "insula_day.webp",
+          "label": "Plate.",
+          "caption": "A Roman apartment block by day: the shop and the good flat at the bottom, more people and less comfort on each floor above, and the garret under the tiles."
+        }
+      ],
+      "fiction_notice": "Marcus, Gaius, Vibia, Decimus and the neighbour are invented characters, and the borrowed-toga errand that runs through the day is our story device. Vespasian, Titus and Seneca were real people; their lines paraphrase the ancient sources. Everything presented as fact is sourced below, and speculation is flagged as speculation in the narration.",
+      "sources": [
+        "<span class=\"kind\">Primary</span>Martial, <i>Epigrams</i> 4.8 (the Roman day, hour by hour); 3.7; 6.93",
+        "<span class=\"kind\">Primary</span>Juvenal, <i>Satires</i> 3 (night traffic, sleeplessness, collapsing flats, dark streets) and 5 (the client's dinner)",
+        "<span class=\"kind\">Primary</span><i>Lex Iulia municipalis</i> (the Tabula Heracleensis, lines 56-67): the daytime ban on wagons",
+        "<span class=\"kind\">Primary</span><i>Digest</i> 9.3.1: liability for things thrown or poured from windows",
+        "<span class=\"kind\">Primary</span>Pliny the Younger, <i>Letters</i> 2.14: paid applause in the Centumviral court",
+        "<span class=\"kind\">Primary</span>Pliny the Elder, <i>Natural History</i> 28.66, 28.191, 35.175, 35.196-198",
+        "<span class=\"kind\">Primary</span>Suetonius, <i>Vespasian</i> 23; Cassius Dio 65(66).14: the urine tax",
+        "<span class=\"kind\">Primary</span>Suetonius, <i>Augustus</i> 30: the vigiles",
+        "<span class=\"kind\">Primary</span>Seneca, <i>Moral Letters</i> 56: living above a bathhouse",
+        "<span class=\"kind\">Primary</span>Aulus Gellius, <i>Attic Nights</i> 3.3.5: the curse on sundials",
+        "<span class=\"kind\">Primary</span>Varro, <i>On Agriculture</i> 3.15; Apicius 8.9: dormice",
+        "<span class=\"kind\">Primary</span>Horace, <i>Satires</i> 1.3.137: the quadrans bath fee",
+        "<span class=\"kind\">Primary</span>Censorinus, <i>De die natali</i> 23; Varro, <i>De lingua Latina</i> 6.4: Roman hours",
+        "<span class=\"kind\">Secondary</span>S. Ellis, <i>The Roman Retail Revolution</i> (Oxford, 2018)",
+        "<span class=\"kind\">Secondary</span>A. Koloski-Ostrow, <i>The Archaeology of Sanitation in Roman Italy</i> (Chapel Hill, 2015)",
+        "<span class=\"kind\">Secondary</span>F. Yegül, <i>Bathing in the Roman World</i> (Cambridge, 2010)",
+        "<span class=\"kind\">Secondary</span>K. Dunbabin, <i>The Roman Banquet</i> (Cambridge, 2003)",
+        "<span class=\"kind\">Secondary</span>K. Bradley, <i>Slavery and Society at Rome</i> (Cambridge, 1994)",
+        "<span class=\"kind\">Secondary</span>A. Wallace-Hadrill, <i>Houses and Society in Pompeii and Herculaneum</i> (Princeton, 1994)",
+        "<span class=\"kind\">Secondary</span>S. Halliday, <i>The Great Stink of London</i> (Stroud, 1999)"
+      ],
+      "archives": [
+        "roman-hours",
+        "the-morning-call",
+        "the-cart-ban",
+        "insulae",
+        "fulleries",
+        "eating-out-in-rome",
+        "roman-baths",
+        "public-latrines",
+        "martial",
+        "the-great-stink"
+      ],
+      "related": [],
+      "number_label": "Episode No. 1",
+      "plate": null
+    }
+  ]
+}

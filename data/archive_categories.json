@@ -1,0 +1,13 @@
+{"categories": [
+ {"id": "rome", "name": "Rome", "blurb": "The city, its republic and its empire: marble on the outside, rented on the inside.", "empty": "Empty for now."},
+ {"id": "everyday-life", "name": "Everyday Life", "blurb": "How ordinary people slept, ate, washed, worked and got home.", "empty": "Empty for now."},
+ {"id": "strange-customs", "name": "Strange Customs", "blurb": "Practices that made perfect sense at the time.", "empty": "Empty for now."},
+ {"id": "personalities", "name": "Personalities", "blurb": "Emperors, poets, satirists and complainers, in their own words where possible.", "empty": "Empty for now."},
+ {"id": "victorian", "name": "Victorian London", "blurb": "The Heckler's home town, which he holds to the same standard as everyone else's.", "empty": "Empty for now."},
+ {"id": "greece", "name": "Greece", "blurb": "Philosophers, playwrights and the occasional very bad idea.", "empty": "This drawer is empty. It will be filled when an episode takes us to Greece, and not before."},
+ {"id": "egypt", "name": "Egypt", "blurb": "Three thousand years of pharaohs, priests and paperwork.", "empty": "This drawer is empty. It will be filled when an episode takes us to Egypt, and not before."},
+ {"id": "medieval-europe", "name": "Medieval Europe", "blurb": "Castles, monasteries and some deeply optimistic medicine.", "empty": "This drawer is empty, and will stay so until we have done the reading."},
+ {"id": "vikings", "name": "Vikings", "blurb": "Seafarers, traders, settlers and, yes, raiders.", "empty": "This drawer is empty, and will stay so until we have done the reading."},
+ {"id": "renaissance", "name": "Renaissance", "blurb": "Genius, patronage and perspective.", "empty": "This drawer is empty, and will stay so until we have done the reading."},
+ {"id": "imperial", "name": "Imperial History", "blurb": "Empires, the Heckler's own included, examined without a flag in hand.", "empty": "This drawer is empty, and will stay so until we have done the reading."}
+]}
